@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #101718;
+  color: #e5efeb;
+  font:
+    16px Arial,
+    sans-serif;
+}
+header,
+section,
+form,
+b,
+button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header,
+section {
+  justify-content: space-between;
+}
+header {
+  border-bottom: 1px solid #334444;
+  padding: 21px 5%;
+}
+b {
+  font-size: 21px;
+}
+b svg,
+header small {
+  color: #71e4c5;
+}
+main {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  width: min(1140px, 94%);
+  margin: 38px auto;
+  gap: 4%;
+}
+aside {
+  border-right: 1px solid #334444;
+  padding-right: 20px;
+}
+button,
+input {
+  font: inherit;
+  font-size: 14px;
+  background: #1a2627;
+  border: 1px solid #425351;
+  color: inherit;
+  padding: 12px;
+  border-radius: 4px;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.55;
+}
+button:hover,
+button[aria-pressed="true"] {
+  background: #203e39;
+  border-color: #65c7ad;
+}
+small,
+span,
+svg,
+text,
+strong {
+  font:
+    13px "IBM Plex Mono",
+    monospace;
+  color: #9eb4b1;
+}
+h2 {
+  font-size: 18px;
+}
+h1 {
+  font-size: 34px;
+  margin: 6px 0;
+  letter-spacing: -1px;
+}
+aside button {
+  margin: 5px 0;
+}
+aside > button {
+  width: 100%;
+  padding: 18px 10px;
+  border-color: transparent;
+}
+i,
+aside svg {
+  margin-left: auto;
+}
+i {
+  background: #71e4c5;
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+}
+p {
+  color: #a7b9b8;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+p[role="alert"] {
+  padding: 14px;
+  background: #392a1b;
+  color: #ffb763;
+  border-left: 3px solid;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 20px 0;
+}
+.metrics button {
+  display: block;
+  text-align: left;
+  padding: 18px;
+}
+strong {
+  display: block;
+  margin-top: 12px;
+  font-size: 30px;
+  color: white;
+}
+figure {
+  background: #172122;
+  padding: 20px;
+  margin: 0 0 24px;
+}
+figure svg {
+  display: block;
+  margin: 10px 0;
+}
+input {
+  min-width: 0;
+  flex: 1;
+}
+article {
+  min-width: 0;
+}
+form button {
+  background: #76e3c3;
+  color: #122522;
+}
+@media (max-width: 800px) {
+  main {
+    display: block;
+    margin: 15px auto;
+  }
+  aside {
+    border: none;
+    padding: 0 0 15px;
+  }
+  aside > button {
+    display: inline-flex;
+    width: 49%;
+    margin: 2px 1% 2px 0;
+    font-size: 12px;
+    gap: 5px;
+  }
+  header span {
+    display: none;
+  }
+  .metrics {
+    gap: 4px;
+  }
+  .metrics button {
+    padding: 10px 5px;
+    font-size: 12px;
+  }
+  strong {
+    font-size: 19px;
+  }
+  small {
+    font-size: 11px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  figure {
+    padding: 10px;
+  }
+  header {
+    padding: 15px 3%;
+  }
+}
